@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Kilometr",
+    "slug": "kilometr",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "pl.kilometr.demo", "edgeToEdgeEnabled": true }
+  }
+}
